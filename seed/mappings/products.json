@@ -1,0 +1,22 @@
+{
+  "mappings": {
+    "properties": {
+      "barcode": { "type": "keyword" },
+      "product_name": { "type": "text", "fields": { "keyword": { "type": "keyword", "ignore_above": 256 } } },
+      "brands": { "type": "keyword" },
+      "countries": { "type": "keyword" },
+      "ingredients": { "type": "text", "fields": { "keyword": { "type": "keyword", "ignore_above": 256 } } },
+      "flagged_ingredients": {
+        "properties": {
+          "name": { "type": "keyword" },
+          "status": { "type": "keyword" }
+        }
+      },
+      "status": { "type": "keyword" },
+      "reasons": { "type": "text" },
+      "source": { "type": "keyword" },
+      "request_id": { "type": "keyword" },
+      "event_time": { "type": "date" }
+    }
+  }
+}
