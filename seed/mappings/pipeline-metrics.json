@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "properties": {
+      "timestamp": { "type": "date" },
+      "query": { "type": "keyword" },
+      "batch_id": { "type": "long" },
+      "num_input_rows": { "type": "long" },
+      "input_rows_per_second": { "type": "float" },
+      "processed_rows_per_second": { "type": "float" }
+    }
+  }
+}

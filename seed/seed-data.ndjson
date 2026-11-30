@@ -1,0 +1,100 @@
+{"index": {"_index": "products", "_id": "6111111000011"}}
+{"barcode": "6111111000011", "product_name": "Chocolate Wafer", "brands": "Nestle", "countries": ["en:egypt"], "ingredients": ["sugar", "wheat flour", "palm oil", "e471", "cocoa"], "flagged_ingredients": [{"name": "e471", "status": "mushbooh"}], "status": "mushbooh", "reasons": ["E471 may be derived from animal fat"], "source": "fake", "event_time": "2026-11-30T09:00:10Z"}
+{"index": {"_index": "products", "_id": "6111111000012"}}
+{"barcode": "6111111000012", "product_name": "Gummy Bears", "brands": "Haribo", "countries": ["en:germany"], "ingredients": ["glucose syrup", "sugar", "gelatin", "citric acid"], "flagged_ingredients": [{"name": "gelatin", "status": "haram"}], "status": "haram", "reasons": ["Gelatin of unspecified origin, possibly pork"], "source": "fake", "event_time": "2026-11-30T09:01:20Z"}
+{"index": {"_index": "products", "_id": "6111111000013"}}
+{"barcode": "6111111000013", "product_name": "Orange Juice", "brands": "Tropicana", "countries": ["en:usa"], "ingredients": ["orange juice", "vitamin c"], "flagged_ingredients": [], "status": "halal", "reasons": [], "source": "fake", "event_time": "2026-11-30T09:02:05Z"}
+{"index": {"_index": "products", "_id": "6111111000014"}}
+{"barcode": "6111111000014", "product_name": "Strawberry Yogurt", "brands": "Danone", "countries": ["en:france"], "ingredients": ["milk", "sugar", "strawberry", "e120", "pectin"], "flagged_ingredients": [{"name": "e120", "status": "haram"}], "status": "haram", "reasons": ["E120 (carmine) is made from insects"], "source": "fake", "event_time": "2026-11-30T09:03:40Z"}
+{"index": {"_index": "products", "_id": "6111111000015"}}
+{"barcode": "6111111000015", "product_name": "Marshmallows", "brands": "Dandies", "countries": ["en:usa"], "ingredients": ["sugar", "gelatin", "corn syrup"], "flagged_ingredients": [{"name": "gelatin", "status": "haram"}], "status": "haram", "reasons": ["Gelatin of unspecified origin, possibly pork"], "source": "fake", "event_time": "2026-11-30T09:04:15Z"}
+{"index": {"_index": "products", "_id": "6111111000016"}}
+{"barcode": "6111111000016", "product_name": "Potato Chips", "brands": "Lays", "countries": ["en:egypt", "en:jordan"], "ingredients": ["potato", "sunflower oil", "salt"], "flagged_ingredients": [], "status": "halal", "reasons": [], "source": "fake", "event_time": "2026-11-30T09:05:30Z"}
+{"index": {"_index": "products", "_id": "6111111000017"}}
+{"barcode": "6111111000017", "product_name": "Cheese Spread", "brands": "Kiri", "countries": ["en:france"], "ingredients": ["milk", "rennet", "salt", "e330"], "flagged_ingredients": [{"name": "rennet", "status": "mushbooh"}], "status": "mushbooh", "reasons": ["Rennet may be animal-derived"], "source": "fake", "event_time": "2026-11-30T09:06:50Z"}
+{"index": {"_index": "products", "_id": "6111111000018"}}
+{"barcode": "6111111000018", "product_name": "Vanilla Ice Cream", "brands": "Magnum", "countries": ["en:uk"], "ingredients": ["milk", "sugar", "e471", "e322", "vanilla"], "flagged_ingredients": [{"name": "e471", "status": "mushbooh"}, {"name": "e322", "status": "mushbooh"}], "status": "mushbooh", "reasons": ["E471 and E322 may be animal-derived"], "source": "fake", "event_time": "2026-11-30T09:08:00Z"}
+{"index": {"_index": "products", "_id": "6111111000019"}}
+{"barcode": "6111111000019", "product_name": "Red Candy", "brands": "Sweetco", "countries": ["en:turkey"], "ingredients": ["sugar", "e120", "glucose syrup"], "flagged_ingredients": [{"name": "e120", "status": "haram"}], "status": "haram", "reasons": ["E120 (carmine) is made from insects"], "source": "fake", "event_time": "2026-11-30T09:09:25Z"}
+{"index": {"_index": "products", "_id": "6111111000020"}}
+{"barcode": "6111111000020", "product_name": "Tomato Sauce", "brands": "Heinz", "countries": ["en:uk"], "ingredients": ["tomato", "sugar", "vinegar", "salt"], "flagged_ingredients": [], "status": "halal", "reasons": [], "source": "fake", "event_time": "2026-11-30T09:10:10Z"}
+{"index": {"_index": "products", "_id": "6111111000021"}}
+{"barcode": "6111111000021", "product_name": "Salad Dressing", "brands": "Hellmann", "countries": ["en:germany"], "ingredients": ["wine vinegar", "oil", "e415"], "flagged_ingredients": [{"name": "wine vinegar", "status": "mushbooh"}], "status": "mushbooh", "reasons": ["Wine vinegar: depends on production process"], "source": "fake", "event_time": "2026-11-30T09:11:45Z"}
+{"index": {"_index": "products", "_id": "6111111000022"}}
+{"barcode": "6111111000022", "product_name": "Protein Bar", "brands": "Quest", "countries": ["en:usa"], "ingredients": ["whey protein", "e471", "cocoa", "sugar"], "flagged_ingredients": [{"name": "e471", "status": "mushbooh"}], "status": "mushbooh", "reasons": ["E471 may be derived from animal fat"], "source": "fake", "event_time": "2026-11-30T09:12:30Z"}
+{"index": {"_index": "products", "_id": "6111111000023"}}
+{"barcode": "6111111000023", "product_name": "Instant Noodles", "brands": "Indomie", "countries": ["en:indonesia", "en:jordan"], "ingredients": ["wheat flour", "palm oil", "salt", "e621"], "flagged_ingredients": [], "status": "halal", "reasons": [], "source": "fake", "event_time": "2026-11-30T09:13:55Z"}
+{"index": {"_index": "products", "_id": "6111111000024"}}
+{"barcode": "6111111000024", "product_name": "Mystery Snack", "brands": "Unknown", "countries": ["en:egypt"], "ingredients": [], "flagged_ingredients": [], "status": "unknown", "reasons": ["No ingredient list available"], "source": "fake", "event_time": "2026-11-30T09:14:40Z"}
+{"index": {"_index": "products", "_id": "6111111000025"}}
+{"barcode": "6111111000025", "product_name": "Lemon Cake", "brands": "Mr Kipling", "countries": ["en:uk"], "ingredients": ["wheat flour", "egg", "sugar", "e471", "e920"], "flagged_ingredients": [{"name": "e471", "status": "mushbooh"}, {"name": "e920", "status": "mushbooh"}], "status": "mushbooh", "reasons": ["E471 and E920 may be animal-derived"], "source": "fake", "event_time": "2026-11-30T09:16:05Z"}
+{"index": {"_index": "products", "_id": "6111111000026"}}
+{"barcode": "6111111000026", "product_name": "Chewing Gum", "brands": "Wrigley", "countries": ["en:usa"], "ingredients": ["gum base", "sugar", "e904", "e422"], "flagged_ingredients": [{"name": "e904", "status": "mushbooh"}, {"name": "e422", "status": "mushbooh"}], "status": "mushbooh", "reasons": ["E904 (shellac) and E422 (glycerol) need verification"], "source": "fake", "event_time": "2026-11-30T09:17:20Z"}
+{"index": {"_index": "products", "_id": "6111111000027"}}
+{"barcode": "6111111000027", "product_name": "Pork Sausage", "brands": "Local Farm", "countries": ["en:germany"], "ingredients": ["pork", "salt", "spices"], "flagged_ingredients": [{"name": "pork", "status": "haram"}], "status": "haram", "reasons": ["Contains pork"], "source": "fake", "event_time": "2026-11-30T09:18:10Z"}
+{"index": {"_index": "products", "_id": "6111111000028"}}
+{"barcode": "6111111000028", "product_name": "Hummus", "brands": "Sabra", "countries": ["en:lebanon"], "ingredients": ["chickpeas", "tahini", "olive oil", "salt"], "flagged_ingredients": [], "status": "halal", "reasons": [], "source": "fake", "event_time": "2026-11-30T09:19:30Z"}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0900-e471"}}
+{"window_start": "2026-11-30T09:00:00Z", "window_end": "2026-11-30T09:05:00Z", "ingredient": "e471", "status": "mushbooh", "count": 37}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0900-gelatin"}}
+{"window_start": "2026-11-30T09:00:00Z", "window_end": "2026-11-30T09:05:00Z", "ingredient": "gelatin", "status": "haram", "count": 29}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0900-e120"}}
+{"window_start": "2026-11-30T09:00:00Z", "window_end": "2026-11-30T09:05:00Z", "ingredient": "e120", "status": "haram", "count": 21}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0900-e322"}}
+{"window_start": "2026-11-30T09:00:00Z", "window_end": "2026-11-30T09:05:00Z", "ingredient": "e322", "status": "mushbooh", "count": 14}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0900-rennet"}}
+{"window_start": "2026-11-30T09:00:00Z", "window_end": "2026-11-30T09:05:00Z", "ingredient": "rennet", "status": "mushbooh", "count": 9}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0900-pork"}}
+{"window_start": "2026-11-30T09:00:00Z", "window_end": "2026-11-30T09:05:00Z", "ingredient": "pork", "status": "haram", "count": 6}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0905-e471"}}
+{"window_start": "2026-11-30T09:05:00Z", "window_end": "2026-11-30T09:10:00Z", "ingredient": "e471", "status": "mushbooh", "count": 42}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0905-gelatin"}}
+{"window_start": "2026-11-30T09:05:00Z", "window_end": "2026-11-30T09:10:00Z", "ingredient": "gelatin", "status": "haram", "count": 25}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0905-e120"}}
+{"window_start": "2026-11-30T09:05:00Z", "window_end": "2026-11-30T09:10:00Z", "ingredient": "e120", "status": "haram", "count": 27}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0905-e920"}}
+{"window_start": "2026-11-30T09:05:00Z", "window_end": "2026-11-30T09:10:00Z", "ingredient": "e920", "status": "mushbooh", "count": 11}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0905-e904"}}
+{"window_start": "2026-11-30T09:05:00Z", "window_end": "2026-11-30T09:10:00Z", "ingredient": "e904", "status": "mushbooh", "count": 8}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0905-pork"}}
+{"window_start": "2026-11-30T09:05:00Z", "window_end": "2026-11-30T09:10:00Z", "ingredient": "pork", "status": "haram", "count": 5}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0910-e471"}}
+{"window_start": "2026-11-30T09:10:00Z", "window_end": "2026-11-30T09:15:00Z", "ingredient": "e471", "status": "mushbooh", "count": 33}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0910-gelatin"}}
+{"window_start": "2026-11-30T09:10:00Z", "window_end": "2026-11-30T09:15:00Z", "ingredient": "gelatin", "status": "haram", "count": 31}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0910-e120"}}
+{"window_start": "2026-11-30T09:10:00Z", "window_end": "2026-11-30T09:15:00Z", "ingredient": "e120", "status": "haram", "count": 18}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0910-e322"}}
+{"window_start": "2026-11-30T09:10:00Z", "window_end": "2026-11-30T09:15:00Z", "ingredient": "e322", "status": "mushbooh", "count": 16}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0910-rennet"}}
+{"window_start": "2026-11-30T09:10:00Z", "window_end": "2026-11-30T09:15:00Z", "ingredient": "rennet", "status": "mushbooh", "count": 12}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0910-e904"}}
+{"window_start": "2026-11-30T09:10:00Z", "window_end": "2026-11-30T09:15:00Z", "ingredient": "e904", "status": "mushbooh", "count": 7}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0915-e471"}}
+{"window_start": "2026-11-30T09:15:00Z", "window_end": "2026-11-30T09:20:00Z", "ingredient": "e471", "status": "mushbooh", "count": 39}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0915-e120"}}
+{"window_start": "2026-11-30T09:15:00Z", "window_end": "2026-11-30T09:20:00Z", "ingredient": "e120", "status": "haram", "count": 24}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0915-gelatin"}}
+{"window_start": "2026-11-30T09:15:00Z", "window_end": "2026-11-30T09:20:00Z", "ingredient": "gelatin", "status": "haram", "count": 22}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0915-e920"}}
+{"window_start": "2026-11-30T09:15:00Z", "window_end": "2026-11-30T09:20:00Z", "ingredient": "e920", "status": "mushbooh", "count": 15}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0915-e322"}}
+{"window_start": "2026-11-30T09:15:00Z", "window_end": "2026-11-30T09:20:00Z", "ingredient": "e322", "status": "mushbooh", "count": 10}
+{"index": {"_index": "flagged-ingredients-5m", "_id": "w0915-pork"}}
+{"window_start": "2026-11-30T09:15:00Z", "window_end": "2026-11-30T09:20:00Z", "ingredient": "pork", "status": "haram", "count": 4}
+{"index": {"_index": "pipeline-metrics", "_id": "m-1"}}
+{"timestamp": "2026-11-30T09:00:30Z", "query": "classify", "batch_id": 1, "num_input_rows": 1200, "input_rows_per_second": 28.5, "processed_rows_per_second": 27.9}
+{"index": {"_index": "pipeline-metrics", "_id": "m-2"}}
+{"timestamp": "2026-11-30T09:02:30Z", "query": "classify", "batch_id": 2, "num_input_rows": 1500, "input_rows_per_second": 35.2, "processed_rows_per_second": 34.1}
+{"index": {"_index": "pipeline-metrics", "_id": "m-3"}}
+{"timestamp": "2026-11-30T09:04:30Z", "query": "classify", "batch_id": 3, "num_input_rows": 1800, "input_rows_per_second": 42.0, "processed_rows_per_second": 40.8}
+{"index": {"_index": "pipeline-metrics", "_id": "m-4"}}
+{"timestamp": "2026-11-30T09:06:30Z", "query": "classify", "batch_id": 4, "num_input_rows": 900, "input_rows_per_second": 21.3, "processed_rows_per_second": 21.0}
+{"index": {"_index": "pipeline-metrics", "_id": "m-5"}}
+{"timestamp": "2026-11-30T09:08:30Z", "query": "classify", "batch_id": 5, "num_input_rows": 1650, "input_rows_per_second": 38.7, "processed_rows_per_second": 37.5}
+{"index": {"_index": "pipeline-metrics", "_id": "m-6"}}
+{"timestamp": "2026-11-30T09:10:30Z", "query": "classify", "batch_id": 6, "num_input_rows": 2000, "input_rows_per_second": 47.9, "processed_rows_per_second": 46.2}
+{"index": {"_index": "pipeline-metrics", "_id": "m-7"}}
+{"timestamp": "2026-11-30T09:12:30Z", "query": "classify", "batch_id": 7, "num_input_rows": 1400, "input_rows_per_second": 32.6, "processed_rows_per_second": 31.9}
+{"index": {"_index": "pipeline-metrics", "_id": "m-8"}}
+{"timestamp": "2026-11-30T09:14:30Z", "query": "classify", "batch_id": 8, "num_input_rows": 1750, "input_rows_per_second": 40.1, "processed_rows_per_second": 39.4}
