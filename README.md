@@ -1,6 +1,6 @@
 # HalalLens Kibana dashboards
 
-HalalLens V5 uses four dashboards to explore product classifications, compare ingredient lookup strategies and track flagged ingredients in five-minute windows. The [Kibana export](kibana/halallens-dashboards-v5.ndjson) contains **4 dashboards and 5 data views**. The 32 Lens panels are embedded in the dashboards, so a clean import reports **9 saved objects**.
+HalalLens V5 uses four dashboards to explore product classifications, compare ingredient lookup strategies and track flagged ingredients in five-minute windows. The [Kibana export](kibana/halallens-dashboards-v5.ndjson) contains **4 dashboards and 5 data views**. The 39 Lens panels are embedded in the dashboards, so a clean import reports **9 saved objects**.
 
 ## Run locally
 
@@ -131,14 +131,19 @@ Skip data import if the intended snapshot is already loaded.
 Batch analytics summarize the complete dataset at processing time.
 Streaming analytics track flagged ingredients in five-minute windows.
 
+### Live demonstration
+
+On **Pipeline & Bloom Performance**, the live panels use the selected run and the dashboard time range. Edit the saved KQL to replace the sample run ID with the run ID shown in the website's live section. Keep the `not metric_type: "micro_batch"` branch of the query so the historical panels still receive their records. Set the dashboard start time before the first batch if you need full-run totals. The historical panels retain the original time range.
+
+**Streaming Analytics** opens at Last 1 hour and refreshes every 5 seconds. Choose a different range for replayed event timestamps. A window appears after Spark closes it.
+
 ## Verify the display
 
 The original three-dashboard export was tested through the UI and import script. Verify the expanded export in an empty space. The figures above describe the V5 reference dataset and may change with new runs.
 
-- The original three dashboards restore **1 December 2026 00:00 through 13 December 2026 00:00** in Palestine time (UTC+2). The end is the start of December 13.
-- The two streaming time charts have panel-specific ranges of **9 December 2026, 18:00–22:00** in Palestine time (16:00–20:00 UTC). For another run, update both panel ranges as well as the dashboard time picker.
+- Overview and the historical Pipeline & Bloom panels use the reference range of **1 December 2026 00:00 through 13 December 2026 00:00** in Palestine time (UTC+2). The live Pipeline & Bloom panels open at Last 24 hours.
 - If dashboards are missing, compare the active space ID with the URL used by the script. A space display name can differ from its ID.
-- If panels are empty, check index names, timestamps, dashboard filters and the saved run ID. For another dataset, update the run filter in all five pipeline metric panels.
+- If panels are empty, check index names, timestamps, dashboard filters and the saved run ID. For another live run, update the dashboard KQL as described above.
 - If the import reports conflicts, inspect Saved Objects in the target space before retrying. A fresh test space avoids overwriting existing work.
 
 ## Update the export
