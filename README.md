@@ -1,6 +1,6 @@
 # HalalLens Kibana dashboards
 
-HalalLens V5 uses three dashboards to explore product classifications, compare ingredient lookup strategies and track flagged ingredients in five-minute windows. The [Kibana export](kibana/halallens-dashboards-v5.ndjson) contains **3 dashboards and 4 data views**. The 26 Lens panels are embedded in the dashboards, so a clean import reports **7 saved objects**.
+HalalLens V5 uses four dashboards to explore product classifications, compare ingredient lookup strategies and track flagged ingredients in five-minute windows. The [Kibana export](kibana/halallens-dashboards-v5.ndjson) contains **4 dashboards and 5 data views**. The 32 Lens panels are embedded in the dashboards, so a clean import reports **9 saved objects**.
 
 ## Run locally
 
@@ -12,13 +12,14 @@ The team tested Elasticsearch and Kibana 9.6.0 with Docker. The local endpoints 
 | `pipeline_metrics` | `timestamp` | Pipeline metrics for a run |
 | `bloom-evaluation` | `evaluated_at` | A lookup strategy evaluation |
 | `flagged-ingredients-5m` | `window_start` | An ingredient and classification aggregated by Spark Structured Streaming over five minutes |
+| `batch-insights` | None | Spark batch analytics |
 
 ### Import through Kibana
 
 1. Open the target space. Use an empty space for the first test.
 2. Go to **Stack Management → Saved Objects → Import**.
-3. Select `kibana/halallens-dashboards-v5.ndjson` and click **Import**. The four data views are included.
-4. Open **Analytics → Dashboards** in the same space and check the three dashboards below.
+3. Select `kibana/halallens-dashboards-v5.ndjson` and click **Import**. The five data views are included.
+4. Open **Analytics → Dashboards** in the same space and check the four dashboards below.
 
 ### Import with Bash
 
@@ -90,11 +91,51 @@ Each mean covers five repetitions. Hash set recorded the lowest mean time and Bl
 
 The reference data contains **1,095,775 flagged occurrences** and approximately **50,069 distinct ingredient values**. Each record already aggregates occurrences. Counting records instead of summing `count` would measure a different quantity. Unrecognized terms can include fragments of label text. This index covers flagged terms only, so it cannot determine the share of halal products.
 
+### HalalLens - Overall Batch Analytics
+
+![Spark Batch Analytics](screenshots/spark-batch.png)
+
+This dashboard presents dataset-wide analytics computed using Apache Spark and Scala.
+
+- Elasticsearch index: `batch-insights`
+- Data view: Batch Insights
+- Time field: None
+- Reference snapshot: 110 aggregated records from 100,000 products.
+
+| Visualization | Purpose |
+|---|---|
+| Ingredient Origins by Classification | Analyze ingredient origins through knowledge base joins |
+| Top 10 Brands | Rank brands by products not classified as Halal |
+| Product Classification by Country | Compare classification percentages |
+| Haram Ingredient Origins by Country | Compare animal and alcoholic origins |
+| Top 5 Haram Ingredients | Identify frequent Haram ingredients |
+| Top 5 Mushbooh Ingredients | Identify ingredients requiring source verification |
+
+Country rankings use total product counts. The Haram origin comparison excludes `en:world`.
+
+Products may appear under multiple countries or ingredient origins.
+
+#### Import Spark batch results
+
+Use the [Spark Batch repository](https://github.com/HalalLens-BigDataProject/halallens-spark-batch).
+
+Place result files from one run inside `batch-results/data/batch-insights/`.
+
+Run from the Spark Batch repository with Python and requests installed.
+
+    python batch-results/import-batch-results.py --dry-run
+    python batch-results/import-batch-results.py --es-url http://localhost:9201
+
+Skip data import if the intended snapshot is already loaded.
+
+Batch analytics summarize the complete dataset at processing time.
+Streaming analytics track flagged ingredients in five-minute windows.
+
 ## Verify the display
 
-Both the UI and script imports were tested in separate Kibana spaces. The figures above describe the V5 reference dataset and may change with new runs.
+The original three-dashboard export was tested through the UI and import script. Verify the expanded export in an empty space. The figures above describe the V5 reference dataset and may change with new runs.
 
-- All three dashboards restore **1 December 2026 00:00 through 13 December 2026 00:00** in Palestine time (UTC+2). The end is the start of December 13.
+- The original three dashboards restore **1 December 2026 00:00 through 13 December 2026 00:00** in Palestine time (UTC+2). The end is the start of December 13.
 - The two streaming time charts have panel-specific ranges of **9 December 2026, 18:00–22:00** in Palestine time (16:00–20:00 UTC). For another run, update both panel ranges as well as the dashboard time picker.
 - If dashboards are missing, compare the active space ID with the URL used by the script. A space display name can differ from its ID.
 - If panels are empty, check index names, timestamps, dashboard filters and the saved run ID. For another dataset, update the run filter in all five pipeline metric panels.
@@ -102,7 +143,7 @@ Both the UI and script imports were tested in separate Kibana spaces. The figure
 
 ## Update the export
 
-Save the dashboards, select all three in **Stack Management → Saved Objects**, then export with related objects included. Replace the tracked NDJSON file, test in a fresh space and refresh the three screenshots.
+Save the dashboards, select all four in **Stack Management → Saved Objects**, then export with related objects included. Replace the tracked NDJSON file, test in a fresh space and refresh the four screenshots.
 
 ## Elastic documentation
 
